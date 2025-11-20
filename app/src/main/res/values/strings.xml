@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartRent Manager</string>
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Manage smarter, build sustainable communities.</string>
+</resources>
+
